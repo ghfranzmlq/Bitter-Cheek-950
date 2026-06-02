@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#1A1A2E">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="⏰ ALARM"
+        android:textSize="48sp"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="40dp" />
+
+    <Button
+        android:id="@+id/btnDismiss"
+        android:layout_width="200dp"
+        android:layout_height="60dp"
+        android:text="DISMISS"
+        android:textSize="20sp"
+        android:backgroundTint="#E94560" />
+
+</LinearLayout>
